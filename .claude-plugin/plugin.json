@@ -1,0 +1,15 @@
+{
+  "name": "trailrunner",
+  "displayName": "TrailRunner Mini",
+  "version": "1.0.0",
+  "description": "Plan hikes, runs and rides, organize your route library and read the map in TrailRunner Mini on your Mac. Local, no account; every change is one undo step.",
+  "author": { "name": "Berbie Software", "url": "https://trailrunnerx.com" },
+  "homepage": "https://trailrunnerx.com/faq/ask-your-assistant/",
+  "repository": "https://github.com/berbie/trailrunner-mcp",
+  "license": "MIT",
+  "keywords": ["maps", "routes", "hiking", "running", "cycling", "gpx", "macos"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://trailrunnerx.com/faq/ask-your-assistant/",
+  "supportUrl": "https://trailrunnerx.com/faq/contact/",
+  "privacyPolicyUrl": "https://trailrunnerx.com/privacy/"
+}
